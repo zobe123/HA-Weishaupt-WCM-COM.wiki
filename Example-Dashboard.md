@@ -1,7 +1,8 @@
 
 ![image](https://github.com/user-attachments/assets/4667990f-46ad-4818-bf62-e7a707136920)
 
-`views:
+```
+views:
   - title: Weishaupt Heating Dashboard
     path: weishaupt_dashboard
     badges: []
@@ -68,4 +69,5 @@
         title: Temperaturverlauf
         logarithmic_scale: true
         max_y_axis: 75
-`
+
+```
