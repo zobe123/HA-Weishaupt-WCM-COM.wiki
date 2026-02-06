@@ -1,7 +1,9 @@
-# Screenshot:
+## Screenshot:
 ![image](https://github.com/user-attachments/assets/4667990f-46ad-4818-bf62-e7a707136920)
 
-# Code: 
+## Code: 
+
+Below is a simple example of a Lovelace view that shows the most important sensors from the Weishaupt WCM-COM integration. You can add this to your dashboard in YAML mode (or replicate it in the UI editor).                                                                              
 ```
 views:
   - title: Weishaupt Heating Dashboard
