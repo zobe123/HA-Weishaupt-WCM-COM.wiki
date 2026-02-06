@@ -1,5 +1,3 @@
-   # Automations & Examples                                                                                                                                         
-                                                                                                                                                                    
    This page shows practical automations using the Weishaupt WCM-COM integration.                                                                                   
                                                                                                                                                                     
    ## Alarm on error codes                                                                                                                                          
