@@ -24,7 +24,10 @@
      – Common issues (−100 °C, `server busy`, `unavailable`, …) and how to fix them
 
    - **[Development Notes](./Development-Notes)**
-     – Internal mapping (CoCo/OBJTELEGRAMM, parameter ids, scaling)         
+     – Internal mapping (CoCo/OBJTELEGRAMM, parameter ids, scaling)
+
+   - **[Example Dashboard](./Example-Dashboard)**
+     – fill me)     
                                                                                                                                                                     
    ## Where to start                                                                                                                                                
                                                                                                                                                                     
