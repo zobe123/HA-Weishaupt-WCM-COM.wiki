@@ -23,7 +23,7 @@
         ~/.homeassistant/custom_components/weishaupt_wcm_com                                                                                                                                                                                                                                                                            
  2. Restart Home Assistant.                                                                                                                                         
                                                                                                                                                                     
- Initial configuration                                                                                                                                              
+ # Initial configuration                                                                                                                                              
                                                                                                                                                                     
  1. Open Home Assistant and go to Settings → Devices & Services.                                                                                                    
  2. Click Add Integration and search for Weishaupt WCM-COM.                                                                                                         
