@@ -21,7 +21,9 @@
      – Example automations, e.g. alarm on error codes                                                                                                               
                                                                                                                                                                     
    - **[Troubleshooting & FAQ](https://github.com/zobe123/HA-Weishaupt-WCM-COM/wiki/Troubleshooting-&-FAQ)**                                                                                                                                      
-     – Common issues (−100 °C, `server busy`, `unavailable`, …) and how to fix them                                                                                 
+     – Common issues (−100 °C, `server busy`, `unavailable`, …) and how to fix them
+   - [Development Notes](./Development-Notes)                                                                                                                       
+     - Internal mapping (CoCo/OBJTELEGRAMM, parameter ids, scaling)         
                                                                                                                                                                     
    ## Where to start                                                                                                                                                
                                                                                                                                                                     
