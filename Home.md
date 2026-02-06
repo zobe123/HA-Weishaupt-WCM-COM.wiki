@@ -11,16 +11,16 @@
                                                                                                                                                                     
    ## Quick links                                                                                                                                                   
                                                                                                                                                                     
-   - **Installation & Setup**                                                                                                                                       
+   - **[Installation & Setup](https://github.com/zobe123/HA-Weishaupt-WCM-COM/wiki/Installation-&-Setup)**                                                                                                                                       
      – How to install via HACS or manually and configure the integration                                                                                            
                                                                                                                                                                     
-   - **Entities & Expert Parameters**                                                                                                                               
+   - **[Entities & Expert Parameters](https://github.com/zobe123/HA-Weishaupt-WCM-COM/wiki/Entities-&-Expert-Parameters)**                                                                                                                               
      – Overview of all standard sensors and expert (Fachmann) values (P10/P12/…/P52)                                                                                
                                                                                                                                                                     
-   - **Automations & Examples**                                                                                                                                     
+   - **[Automations & Examples](https://github.com/zobe123/HA-Weishaupt-WCM-COM/wiki/Automations-&-Examples)**                                                                                                                                     
      – Example automations, e.g. alarm on error codes                                                                                                               
                                                                                                                                                                     
-   - **Troubleshooting & FAQ**                                                                                                                                      
+   - **[Troubleshooting & FAQ](https://github.com/zobe123/HA-Weishaupt-WCM-COM/wiki/Troubleshooting-&-FAQ)**                                                                                                                                      
      – Common issues (−100 °C, `server busy`, `unavailable`, …) and how to fix them                                                                                 
                                                                                                                                                                     
    ## Where to start                                                                                                                                                
