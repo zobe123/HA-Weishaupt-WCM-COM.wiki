@@ -1,5 +1,3 @@
-   # Installation & Setup                                                                                                                                           
-                                                                                                                                                                    
    This page summarizes how to install and configure the **Weishaupt WCM-COM** integration in Home Assistant.                                                       
                                                                                                                                                                     
    ## Installation via HACS (recommended)                                                                                                                           
