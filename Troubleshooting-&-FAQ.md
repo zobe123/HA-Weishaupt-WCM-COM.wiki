@@ -1,5 +1,3 @@
-   # Troubleshooting & FAQ                                                                                                                                          
-                                                                                                                                                                    
    This page lists common issues and how to solve them.                                                                                                             
                                                                                                                                                                     
    ## −100.0 °C and `unavailable` sensors                                                                                                                           
