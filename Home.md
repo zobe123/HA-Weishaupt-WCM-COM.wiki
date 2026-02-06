@@ -27,7 +27,7 @@
      – Internal mapping (CoCo/OBJTELEGRAMM, parameter ids, scaling)
 
    - **[Example Dashboard](./Example-Dashboard)**
-     – Screenshot & code)     
+     – Screenshot & code
                                                                                                                                                                     
    ## Where to start                                                                                                                                                
                                                                                                                                                                     
