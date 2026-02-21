@@ -1,6 +1,6 @@
 # Reverse Engineering Values (WCM-COM)
 
-Gesamt: **103** Einträge.
+Gesamt: **138** Einträge.
 
 |script|P|text_id|word_keys|bezeichnung|dom_id|weishaupt_id|unit|method|coco_address|
 |---|---|---|---|---|---|---|---|---|---|
@@ -32,36 +32,36 @@ Gesamt: **103** Einträge.
 |Form_Heizkreis_Datum.js||||Sommerzeit Start|idTFDDF|64991|date|METH_DATE|[6,u8CurrentBuskennung,1,64991,0,2,0,0]|
 |Form_Heizkreis_Datum.js||||Sommerzeit Ende|idTFDE0|64992|date|METH_DATE|[6,u8CurrentBuskennung,1,64992,0,2,0,0]|
 |Form_Heizkreis_Datum.js||||Sommerzeit Ende|idTFDE1|64993|date|METH_DATE|[6,u8CurrentBuskennung,1,64993,0,2,0,0]|
-|Form_Heizkreis_Fachmann.js|P381|381|red_op|Reduziertbetrieb|idT0132|306|raw|METH_CALC2|[6,u8CurrentBuskennung,1,306,0,0,0,0]|
-|Form_Heizkreis_Fachmann.js|P382|382|frost_heating_limit|Frostheizgrenze|idT02BE|702|raw|METH_APPL|[6,u8CurrentBuskennung,1,702,0,0,0,0]|
-|Form_Heizkreis_Fachmann.js|P383|383|on2 opti max2|Ein Opti MAX|idT0110|272|raw|METH_APPL|[6,u8CurrentBuskennung,1,272,0,0,0,0]|
-|Form_Heizkreis_Fachmann.js|P383|383|on2 opti actual|Ein Opti IST|idT096E|2414|raw|METH_APPL|[6,u8CurrentBuskennung,1,2414,0,0,0,0]|
-|Form_Heizkreis_Fachmann.js|P388|388|roomthermostat|Raumthermostat #1|idT0A1C|2588|raw|METH_CALC2|[6,u8CurrentBuskennung,1,2588,0,0,0,0]|
-|Form_Heizkreis_Fachmann.js|P394|394|max ww charge_time|Max. WW Ladezeit|idT0180|384|raw|METH_CALC2|[12,u8CurrentBuskennung,1,384,0,0,0,0]|
+|Form_Heizkreis_Fachmann.js||381|red_op|Reduziertbetrieb|idT0132|306|raw|METH_CALC2|[6,u8CurrentBuskennung,1,306,0,0,0,0]|
+|Form_Heizkreis_Fachmann.js||382|frost_heating_limit|Frostheizgrenze|idT02BE|702|raw|METH_APPL|[6,u8CurrentBuskennung,1,702,0,0,0,0]|
+|Form_Heizkreis_Fachmann.js||383|on2 opti max2|Ein Opti MAX|idT0110|272|raw|METH_APPL|[6,u8CurrentBuskennung,1,272,0,0,0,0]|
+|Form_Heizkreis_Fachmann.js||383|on2 opti actual|Ein Opti IST|idT096E|2414|raw|METH_APPL|[6,u8CurrentBuskennung,1,2414,0,0,0,0]|
+|Form_Heizkreis_Fachmann.js||388|roomthermostat|Raumthermostat #1|idT0A1C|2588|raw|METH_CALC2|[6,u8CurrentBuskennung,1,2588,0,0,0,0]|
+|Form_Heizkreis_Fachmann.js||394|max ww charge_time|Max. WW Ladezeit|idT0180|384|raw|METH_CALC2|[12,u8CurrentBuskennung,1,384,0,0,0,0]|
 |Form_Heizkreis_Konfiguration.js||315|pump||idT0973|2419|raw|METH_PROZ|[6,u8CurrentBuskennung,1,2419,0,0,0,0]|
 |Form_Heizkreis_Konfiguration.js||315|voltage||idT0141|321|raw|METH_PROZ|[6,u8CurrentBuskennung,1,321,0,0,0,0]|
-|Form_WCM_KA_Fachmann.js|P524|524|spec_level|Sonderniveau|idTFDEE|65006|°C|METH_TEMP|[9,u8CurrentBuskennung,1,65006,0,0,0,0]|
-|Form_WCM_KA_Fachmann.js|P531|531|folgewechselmodus|Folgewechsel|idTFDED|65005|raw|METH_CALC2|[9,u8CurrentBuskennung,1,65005,0,0,0,0]|
-|Form_WCM_KA_Fachmann.js|P532|532|wechselzeit|Wechsel Zeit|idTFDEC|65004|raw|METH_CALC2|[9,u8CurrentBuskennung,1,65004,0,0,0,0]|
-|Form_WCM_KA_Fachmann.js|P533|533|kesselfolge|Kesselfolge 1|idTFDCE|64970|raw|METH_APPL|[9,u8CurrentBuskennung,1,64970,0,1,0,0]|
-|Form_WCM_KA_Fachmann.js|P534|534|kesselfolge|Kesselfolge 1|idTFDCD|64971|raw|METH_APPL|[9,u8CurrentBuskennung,1,64971,0,1,0,0]|
-|Form_WCM_KA_Fachmann.js|P535|535|modulation min2|Kesselfolge 1|idTFDCC|64972|raw|METH_APPL|[9,u8CurrentBuskennung,1,64972,0,1,0,0]|
-|Form_WCM_KA_Fachmann.js|P536|536|modulation max2|Kesselfolge 1|idTFDCB|64973|raw|METH_APPL|[9,u8CurrentBuskennung,1,64973,0,1,0,0]|
-|Form_WCM_KA_Fachmann.js|P537|537|sperrzeit|Kesselfolge 1|idTFDCA|64974|raw|METH_APPL|[9,u8CurrentBuskennung,1,64974,0,1,0,0]|
-|Form_WCM_KA_Fachmann.js|P538|538|abregeldiff|Kesselfolge 2|idTFDD8|64980|raw|METH_APPL|[9,u8CurrentBuskennung,1,64980,0,2,0,0]|
-|Form_WCM_KA_Fachmann.js|P539|539|1_p_regler|Kesselfolge 2|idTFDD7|64981|raw|METH_APPL|[9,u8CurrentBuskennung,1,64981,0,2,0,0]|
-|Form_WCM_KA_Fachmann.js|P540|540|i_regler|Kesselfolge 2|idTFDD6|64982|raw|METH_APPL|[9,u8CurrentBuskennung,1,64982,0,2,0,0]|
-|Form_WCM_KA_Fachmann.js|P551|551|gate ueberhoehung|Kesselfolge 2|idTFDD5|64983|raw|METH_APPL|[9,u8CurrentBuskennung,1,64983,0,2,0,0]|
-|Form_WCM_KA_Fachmann.js|P552|552|gate min|Kesselfolge 2|idTFDD4|64984|raw|METH_APPL|[9,u8CurrentBuskennung,1,64984,0,2,0,0]|
-|Form_WCM_KA_Fachmann.js|P553|553|gate max|P WEZ Aus|idTFDEB|65003|raw|METH_CALC2|[9,u8CurrentBuskennung,1,65003,0,0,0,0]|
-|Form_WCM_KA_Fachmann.js|P572|572|normal ww target|P WEZ Ein|idTFDEA|65002|raw|METH_CALC2|[9,u8CurrentBuskennung,1,65002,0,0,0,0]|
-|Form_WCM_KA_Fachmann.js|P573|573|absenk ww target|Sperrzeit|idT0025|37|raw|METH_CALC2|[9,u8CurrentBuskennung,1,37,0,3,0,0]|
-|Form_WCM_KA_Fachmann.js|P577|577|max charge_time ww|Abregeldiff|idTFDE9|65001|°C|METH_TEMP|[9,u8CurrentBuskennung,1,65001,0,3,0,0]|
-|Form_WCM_KA_Fachmann.js|P578|578|max power ww|1/P Regler|idT029F|671|raw|METH_CALC2|[9,u8CurrentBuskennung,1,671,0,3,0,0]|
-|Form_WCM_KA_Fachmann.js|P591|591|date|I Regler|idT029E|670|raw|METH_CALC2|[9,u8CurrentBuskennung,1,670,0,3,0,0]|
-|Form_WCM_KA_Fachmann.js|P592|592|time|Weiche ÃberhÃ¶h|idTFDE8|65000|°C|METH_TEMP|[9,u8CurrentBuskennung,1,65000,0,3,0,0]|
-|Form_WCM_KA_Fachmann.js|P593|593|summertime begin|Weiche Min.|idTFDE7|64999|°C|METH_TEMP|[9,u8CurrentBuskennung,1,64999,0,3,0,0]|
-|Form_WCM_KA_Fachmann.js|P594|594|summertime end|Weiche Max|idTFDE6|64998|°C|METH_TEMP|[9,u8CurrentBuskennung,1,64998,0,3,0,0]|
+|Form_WCM_KA_Fachmann.js||524|spec_level|Sonderniveau|idTFDEE|65006|°C|METH_TEMP|[9,u8CurrentBuskennung,1,65006,0,0,0,0]|
+|Form_WCM_KA_Fachmann.js||531|folgewechselmodus|Folgewechsel|idTFDED|65005|raw|METH_CALC2|[9,u8CurrentBuskennung,1,65005,0,0,0,0]|
+|Form_WCM_KA_Fachmann.js||532|wechselzeit|Wechsel Zeit|idTFDEC|65004|raw|METH_CALC2|[9,u8CurrentBuskennung,1,65004,0,0,0,0]|
+|Form_WCM_KA_Fachmann.js||533|kesselfolge|Kesselfolge 1|idTFDCE|64970|raw|METH_APPL|[9,u8CurrentBuskennung,1,64970,0,1,0,0]|
+|Form_WCM_KA_Fachmann.js||534|kesselfolge|Kesselfolge 1|idTFDCD|64971|raw|METH_APPL|[9,u8CurrentBuskennung,1,64971,0,1,0,0]|
+|Form_WCM_KA_Fachmann.js||535|modulation min2|Kesselfolge 1|idTFDCC|64972|raw|METH_APPL|[9,u8CurrentBuskennung,1,64972,0,1,0,0]|
+|Form_WCM_KA_Fachmann.js||536|modulation max2|Kesselfolge 1|idTFDCB|64973|raw|METH_APPL|[9,u8CurrentBuskennung,1,64973,0,1,0,0]|
+|Form_WCM_KA_Fachmann.js||537|sperrzeit|Kesselfolge 1|idTFDCA|64974|raw|METH_APPL|[9,u8CurrentBuskennung,1,64974,0,1,0,0]|
+|Form_WCM_KA_Fachmann.js||538|abregeldiff|Kesselfolge 2|idTFDD8|64980|raw|METH_APPL|[9,u8CurrentBuskennung,1,64980,0,2,0,0]|
+|Form_WCM_KA_Fachmann.js||539|1_p_regler|Kesselfolge 2|idTFDD7|64981|raw|METH_APPL|[9,u8CurrentBuskennung,1,64981,0,2,0,0]|
+|Form_WCM_KA_Fachmann.js||540|i_regler|Kesselfolge 2|idTFDD6|64982|raw|METH_APPL|[9,u8CurrentBuskennung,1,64982,0,2,0,0]|
+|Form_WCM_KA_Fachmann.js||551|gate ueberhoehung|Kesselfolge 2|idTFDD5|64983|raw|METH_APPL|[9,u8CurrentBuskennung,1,64983,0,2,0,0]|
+|Form_WCM_KA_Fachmann.js||552|gate min|Kesselfolge 2|idTFDD4|64984|raw|METH_APPL|[9,u8CurrentBuskennung,1,64984,0,2,0,0]|
+|Form_WCM_KA_Fachmann.js||553|gate max|P WEZ Aus|idTFDEB|65003|raw|METH_CALC2|[9,u8CurrentBuskennung,1,65003,0,0,0,0]|
+|Form_WCM_KA_Fachmann.js||572|normal ww target|P WEZ Ein|idTFDEA|65002|raw|METH_CALC2|[9,u8CurrentBuskennung,1,65002,0,0,0,0]|
+|Form_WCM_KA_Fachmann.js||573|absenk ww target|Sperrzeit|idT0025|37|raw|METH_CALC2|[9,u8CurrentBuskennung,1,37,0,3,0,0]|
+|Form_WCM_KA_Fachmann.js||577|max charge_time ww|Abregeldiff|idTFDE9|65001|°C|METH_TEMP|[9,u8CurrentBuskennung,1,65001,0,3,0,0]|
+|Form_WCM_KA_Fachmann.js||578|max power ww|1/P Regler|idT029F|671|raw|METH_CALC2|[9,u8CurrentBuskennung,1,671,0,3,0,0]|
+|Form_WCM_KA_Fachmann.js||591|date|I Regler|idT029E|670|raw|METH_CALC2|[9,u8CurrentBuskennung,1,670,0,3,0,0]|
+|Form_WCM_KA_Fachmann.js||592|time|Weiche ÃberhÃ¶h|idTFDE8|65000|°C|METH_TEMP|[9,u8CurrentBuskennung,1,65000,0,3,0,0]|
+|Form_WCM_KA_Fachmann.js||593|summertime begin|Weiche Min.|idTFDE7|64999|°C|METH_TEMP|[9,u8CurrentBuskennung,1,64999,0,3,0,0]|
+|Form_WCM_KA_Fachmann.js||594|summertime end|Weiche Max|idTFDE6|64998|°C|METH_TEMP|[9,u8CurrentBuskennung,1,64998,0,3,0,0]|
 |Form_WCM_KA_Fachmann.js||||Normal WW Soll|idT0013|19|°C|METH_TEMP|[9,u8CurrentBuskennung,1,19,0,4,0,0]|
 |Form_WCM_KA_Fachmann.js||||Absenk WW Soll|idT028A|650|°C|METH_TEMP|[9,u8CurrentBuskennung,1,650,0,4,0,0]|
 |Form_WCM_KA_Fachmann.js||||Max. WW-Ladezeit|idT0180|384|raw|METH_CALC2|[9,u8CurrentBuskennung,1,384,0,4,0,0]|
@@ -75,35 +75,70 @@ Gesamt: **103** Einträge.
 |Form_WCM_KA_Fachmann.js||||Sommerzeit Start Monat|idTFDDF|64991|date|METH_DATE|[9,u8CurrentBuskennung,1,64991,0,5,0,0]|
 |Form_WCM_KA_Fachmann.js||||Sommerzeit Ende Tag|idTFDE0|64992|date|METH_DATE|[9,u8CurrentBuskennung,1,64992,0,5,0,0]|
 |Form_WCM_KA_Fachmann.js||||Sommerzeit Ende Monat|idTFDE1|64993|date|METH_DATE|[9,u8CurrentBuskennung,1,64993,0,5,0,0]|
-|Form_WCM_SOL_Fachmann.js|P317|317|solar_scheme||idT64994|64994|°C|METH_TEMP|[3,u8CurrentBuskennung,1,64994,0,1,0,0]|
-|Form_WCM_SOL_Fachmann.js|P319|319|collectorfield||idT64995|64995|°C|METH_TEMP|[3,u8CurrentBuskennung,1,64995,0,1,0,0]|
-|Form_WCM_SOL_Fachmann.js|P321|321|ap max||idT1729|1729|raw|METH_CALC2|[3,u8CurrentBuskennung,1,1729,0,1,0,0]|
-|Form_WCM_SOL_Fachmann.js|P322|322|ap min||idT1730|1730|°C|METH_TEMP|[3,u8CurrentBuskennung,1,1730,0,1,0,0]|
-|Form_WCM_SOL_Fachmann.js|P333|333|configuration sol||idT1731|1731|°C|METH_TEMP|[3,u8CurrentBuskennung,1,1731,0,1,0,0]|
-|Form_WCM_SOL_Fachmann.js|P821|821|buffer switch_diff||idT0949|949|°C|METH_TEMP|[3,u8CurrentBuskennung,1,949,0,1,0,0]|
-|Form_WCM_SOL_Fachmann.js|P822|822|buffer ueberhoehung||idT0951|951|°C|METH_TEMP|[3,u8CurrentBuskennung,1,951,0,2,0,0]|
-|Form_WCM_SOL_Fachmann.js|P823|823|umsch_temp||idT0404|404|°C|METH_TEMP|[3,u8CurrentBuskennung,1,404,0,2,0,0]|
-|Form_WCM_SOL_Fachmann.js|P841|841|min2 volume_current||idT0440|440|°C|METH_TEMP|[3,u8CurrentBuskennung,1,440,0,2,0,0]|
-|Form_WCM_SOL_Fachmann.js|P842|842|max2 volume_current||idT0405|405|°C|METH_TEMP|[3,u8CurrentBuskennung,1,405,0,2,0,0]|
-|Form_WCM_SOL_Fachmann.js|P845|845|min2 power collector||idT0948|948|°C|METH_TEMP|[3,u8CurrentBuskennung,1,948,0,2,0,0]|
-|Form_WCM_SOL_Fachmann.js|P861|861|min2 collector||idT0956|956|raw|METH_CALC2|[3,u8CurrentBuskennung,1,956,0,2,0,0]|
-|Form_WCM_SOL_Fachmann.js|P862|862|switch_diff on2||idT0946|946|°C|METH_TEMP|[3,u8CurrentBuskennung,1,946,0,2,0,0]|
-|Form_WCM_SOL_Fachmann.js|P863|863|regeldiff||idT0947|947|°C|METH_TEMP|[3,u8CurrentBuskennung,1,947,0,2,0,0]|
-|Form_WTC_G_Fachmann.js|P18|18|spec_level heating_mode|Sonderniveau Heizbetrieb|idT0C1E|3102|°C|METH_TEMP|[10,u8CurrentBuskennung,1,3102,0,0,0,0]|
-|Form_WTC_G_Fachmann.js|P20|20|corr_outside_sensor|Korrektur Außenfühler|idT0C1F|3103|°C|METH_TEMP|[10,u8CurrentBuskennung,1,3103,0,0,0,0]|
-|Form_WTC_G_Fachmann.js|P30|30|min vl target|Min. VL Soll|idT001F|31|°C|METH_TEMP|[10,u8CurrentBuskennung,1,31,0,0,0,0]|
-|Form_WTC_G_Fachmann.js|P31|31|max vl target|Max. VL Soll|idT0027|39|°C|METH_TEMP|[10,u8CurrentBuskennung,1,39,0,1,0,0]|
-|Form_WTC_G_Fachmann.js|P32|32|switch_diff vl|Schaltdifferenz VL|idT0022|34|°C|METH_TEMP|[10,u8CurrentBuskennung,1,34,0,1,0,0]|
-|Form_WTC_G_Fachmann.js|P34|34|burner pulse_lock|Brenner Taktsperre|idT0143|323|raw|METH_CALC2|[10,u8CurrentBuskennung,1,323,0,1,0,0]|
-|Form_WTC_G_Fachmann.js|P37|37|max power heating|Max. Leistung Heizung|idT0160|319|raw|METH_CALC2|[10,u8CurrentBuskennung,1,319,0,1,0,0]|
-|Form_WTC_G_Fachmann.js|P38|38|max power ww|Max. Leistung WW|idT0159|345|raw|METH_CALC2|[10,u8CurrentBuskennung,1,345,0,1,0,0]|
-|Form_WTC_G_Fachmann.js|P52|52|max charge_time ww|Max. WW-Ladezeit|idT0180|384|raw|METH_CALC2|[10,u8CurrentBuskennung,1,384,0,1,0,0]|
-|Form_WTC_O_Fachmann.js|P18|18|spec_level heating_mode|Sonderniveau Heizbetrieb|idT0C1E|3102|°C|METH_TEMP|[10,u8CurrentBuskennung,1,3102,0,0,0,0]|
-|Form_WTC_O_Fachmann.js|P20|20|corr_outside_sensor|Korrektur Außenfühler|idT0C1F|3103|°C|METH_TEMP|[10,u8CurrentBuskennung,1,3103,0,0,0,0]|
-|Form_WTC_O_Fachmann.js|P23|23|facility_frost_cont|Anlagenfrostschutz|idT0A00|2560|°C|METH_TEMP|[10,u8CurrentBuskennung,1,2560,0,0,0,0]|
-|Form_WTC_O_Fachmann.js|P30|30|min vl target|Min. VL Soll|idT001F|31|°C|METH_TEMP|[10,u8CurrentBuskennung,1,31,0,0,0,0]|
-|Form_WTC_O_Fachmann.js|P31|31|max vl target|Max. VL Soll|idT0027|39|°C|METH_TEMP|[10,u8CurrentBuskennung,1,39,0,1,0,0]|
-|Form_WTC_O_Fachmann.js|P32|32|switch_diff vl|Schaltdifferenz VL|idT0022|34|°C|METH_TEMP|[10,u8CurrentBuskennung,1,34,0,1,0,0]|
-|Form_WTC_O_Fachmann.js|P34|34|burner pulse_lock|Brenner Taktsperre|idT0143|323|raw|METH_CALC2|[10,u8CurrentBuskennung,1,323,0,1,0,0]|
-|Form_WTC_O_Fachmann.js|P37|37|max power heating|Max. Leistung Heizung|idT0160|4148|raw|METH_CALC2|[10,u8CurrentBuskennung,1,4148,0,1,0,0]|
-|Form_WTC_O_Fachmann.js|P52|52|max charge_time ww|Max. WW-Ladezeit|idT0180|384|raw|METH_CALC2|[10,u8CurrentBuskennung,1,384,0,1,0,0]|
+|Form_WCM_SOL_Fachmann.js||317|solar_scheme||idT64994|64994|°C|METH_TEMP|[3,u8CurrentBuskennung,1,64994,0,1,0,0]|
+|Form_WCM_SOL_Fachmann.js||319|collectorfield||idT64995|64995|°C|METH_TEMP|[3,u8CurrentBuskennung,1,64995,0,1,0,0]|
+|Form_WCM_SOL_Fachmann.js||321|ap max||idT1729|1729|raw|METH_CALC2|[3,u8CurrentBuskennung,1,1729,0,1,0,0]|
+|Form_WCM_SOL_Fachmann.js||322|ap min||idT1730|1730|°C|METH_TEMP|[3,u8CurrentBuskennung,1,1730,0,1,0,0]|
+|Form_WCM_SOL_Fachmann.js||333|configuration sol||idT1731|1731|°C|METH_TEMP|[3,u8CurrentBuskennung,1,1731,0,1,0,0]|
+|Form_WCM_SOL_Fachmann.js||821|buffer switch_diff||idT0949|949|°C|METH_TEMP|[3,u8CurrentBuskennung,1,949,0,1,0,0]|
+|Form_WCM_SOL_Fachmann.js||822|buffer ueberhoehung||idT0951|951|°C|METH_TEMP|[3,u8CurrentBuskennung,1,951,0,2,0,0]|
+|Form_WCM_SOL_Fachmann.js||823|umsch_temp||idT0404|404|°C|METH_TEMP|[3,u8CurrentBuskennung,1,404,0,2,0,0]|
+|Form_WCM_SOL_Fachmann.js||841|min2 volume_current||idT0440|440|°C|METH_TEMP|[3,u8CurrentBuskennung,1,440,0,2,0,0]|
+|Form_WCM_SOL_Fachmann.js||842|max2 volume_current||idT0405|405|°C|METH_TEMP|[3,u8CurrentBuskennung,1,405,0,2,0,0]|
+|Form_WCM_SOL_Fachmann.js||845|min2 power collector||idT0948|948|°C|METH_TEMP|[3,u8CurrentBuskennung,1,948,0,2,0,0]|
+|Form_WCM_SOL_Fachmann.js||861|min2 collector||idT0956|956|raw|METH_CALC2|[3,u8CurrentBuskennung,1,956,0,2,0,0]|
+|Form_WCM_SOL_Fachmann.js||862|switch_diff on2||idT0946|946|°C|METH_TEMP|[3,u8CurrentBuskennung,1,946,0,2,0,0]|
+|Form_WCM_SOL_Fachmann.js||863|regeldiff||idT0947|947|°C|METH_TEMP|[3,u8CurrentBuskennung,1,947,0,2,0,0]|
+|Form_WTC_G_Fachmann.js|||device_conf|Sonderniveau Heizbetrieb|idT0C1E|3102|°C|METH_TEMP|[10,u8CurrentBuskennung,1,3102,0,0,0,0]|
+|Form_WTC_G_Fachmann.js|||boiler_adress|AuÃenfÃ¼hler-Korrektur|idT0C1F|3103|°C|METH_TEMP|[10,u8CurrentBuskennung,1,3103,0,0,0,0]|
+|Form_WTC_G_Fachmann.js|||spec_level heating_mode|Min. VL Soll|idT001F|31|°C|METH_TEMP|[10,u8CurrentBuskennung,1,31,0,0,0,0]|
+|Form_WTC_G_Fachmann.js|||corr_outside_sensor|Max. VL Soll|idT0027|39|°C|METH_TEMP|[10,u8CurrentBuskennung,1,39,0,1,0,0]|
+|Form_WTC_G_Fachmann.js|||facility_frost_cont|Schaltdifferenz|idT0022|34|°C|METH_TEMP|[10,u8CurrentBuskennung,1,34,0,1,0,0]|
+|Form_WTC_G_Fachmann.js|||min vl target|Brenner Taktsperre|idT0143|323|raw|METH_CALC2|[10,u8CurrentBuskennung,1,323,0,1,0,0]|
+|Form_WTC_G_Fachmann.js|||max vl target|Max. Leistung Heizung|idT0160|319|raw|METH_CALC2|[10,u8CurrentBuskennung,1,319,0,1,0,0]|
+|Form_WTC_G_Fachmann.js|||switch_diff vl|Max. Leistung WW|idT0159|345|raw|METH_CALC2|[10,u8CurrentBuskennung,1,345,0,1,0,0]|
+|Form_WTC_G_Fachmann.js|||burner pulse_lock|Max. WW- Ladezeit|idT0180|384|raw|METH_CALC2|[10,u8CurrentBuskennung,1,384,0,1,0,0]|
+|Form_WTC_O_Fachmann.js|||device_conf|Sonderniveau Heizbetrieb|idT0C1E|3102|°C|METH_TEMP|[10,u8CurrentBuskennung,1,3102,0,0,0,0]|
+|Form_WTC_O_Fachmann.js|||boiler_adress|AuÃenfÃ¼hler-Korrektur|idT0C1F|3103|°C|METH_TEMP|[10,u8CurrentBuskennung,1,3103,0,0,0,0]|
+|Form_WTC_O_Fachmann.js|||spec_level heating_mode|Anlagenfrostschutz|idT0A00|2560|°C|METH_TEMP|[10,u8CurrentBuskennung,1,2560,0,0,0,0]|
+|Form_WTC_O_Fachmann.js|||corr_outside_sensor|Min. VL Soll|idT001F|31|°C|METH_TEMP|[10,u8CurrentBuskennung,1,31,0,0,0,0]|
+|Form_WTC_O_Fachmann.js|||facility_frost_cont|Max. VL Soll|idT0027|39|°C|METH_TEMP|[10,u8CurrentBuskennung,1,39,0,1,0,0]|
+|Form_WTC_O_Fachmann.js|||min vl target|Schaltdifferenz|idT0022|34|°C|METH_TEMP|[10,u8CurrentBuskennung,1,34,0,1,0,0]|
+|Form_WTC_O_Fachmann.js|||max vl target|Brenner Taktsperre|idT0143|323|raw|METH_CALC2|[10,u8CurrentBuskennung,1,323,0,1,0,0]|
+|Form_WTC_O_Fachmann.js|||switch_diff|Max. Leistung Heizung|idT0160|4148|raw|METH_CALC2|[10,u8CurrentBuskennung,1,4148,0,1,0,0]|
+|Form_WTC_O_Fachmann.js|||burner pulse_lock|Max. WW- Ladezeit|idT0180|384|raw|METH_CALC2|[10,u8CurrentBuskennung,1,384,0,1,0,0]|
+|Form_WTC_G_Prozesswerte.js||||idT0051|idT0051|81|bool|METH_CHECKBOX_RO|[10,u8CurrentBuskennung,1,81,0,0,0,0]|
+|Form_WTC_G_Prozesswerte.js||||idT05D9|idT05D9|1497|bool|METH_CHECKBOX_RO|[10,u8CurrentBuskennung,1,1497,0,0,0,0]|
+|Form_WTC_G_Prozesswerte.js||||idT05DA|idT05DA|1498|bool|METH_CHECKBOX_RO|[10,u8CurrentBuskennung,1,1498,0,0,0,0]|
+|Form_WTC_G_Prozesswerte.js||||idT01D2|idT01D2|466|bool|METH_CHECKBOX_RO|[10,u8CurrentBuskennung,1,466,0,0,0,0]|
+|Form_WTC_G_Prozesswerte.js||||idT0176|idT0176|373|raw|METH_CALC_WOP|[10,u8CurrentBuskennung,1,373,0,0,0,0]|
+|Form_WTC_G_Prozesswerte.js||||idT0001|idT0001|1|raw|METH_CALC_WOP|[10,u8CurrentBuskennung,1,1,0,0,0,0]|
+|Form_WTC_G_Prozesswerte.js||||idT008A|idT008A|138|raw|METH_CALC|[10,u8CurrentBuskennung,1,138,0,1,0,0]|
+|Form_WTC_G_Prozesswerte.js||||idT0A0C|idT0A0C|2572|°C|METH_TEMP2|[10,u8CurrentBuskennung,1,2572,0,1,0,0]|
+|Form_WTC_G_Prozesswerte.js||||idT0002|idT0002|2|°C|METH_TEMP2|[10,u8CurrentBuskennung,1,2,0,1,0,0]|
+|Form_WTC_G_Prozesswerte.js||||idT0C1D|idT0C1D|3101|°C|METH_TEMP2|[10,u8CurrentBuskennung,1,3101,0,1,0,0]|
+|Form_WTC_G_Prozesswerte.js||||idT0145|idT0145|325|°C|METH_TEMP2|[10,u8CurrentBuskennung,1,325,0,1,0,0]|
+|Form_WTC_G_Prozesswerte.js||||idT000C|idT000C|12|°C|METH_TEMP2|[10,u8CurrentBuskennung,1,12,0,1,0,0]|
+|Form_WTC_G_Prozesswerte.js||||idT000E|idT000E|14|°C|METH_TEMP2|[10,u8CurrentBuskennung,1,14,0,1,0,0]|
+|Form_WTC_G_Prozesswerte.js||||idT0076|idT0076|118|°C|METH_TEMP2|[10,u8CurrentBuskennung,1,118,0,1,0,0]|
+|Form_WTC_G_Prozesswerte.js||||idT0C56|idT0C56|3158|raw|METH_CALC_WOP|[10,u8CurrentBuskennung,1,3158,0,2,0,0]|
+|Form_WTC_G_Prozesswerte.js||||idT0C57|idT0C57|3159|raw|METH_CALC_WOP|[10,u8CurrentBuskennung,1,3159,0,2,0,0]|
+|Form_WTC_G_Prozesswerte.js||||idT02BC|idT02BC|700|raw|METH_CALC_UNSIGNED_NO_DEC_POINT|[10,u8CurrentBuskennung,1,700,0,2,0,0]|
+|Form_WTC_O_Prozesswerte.js||||idT0051|idT0051|81|bool|METH_CHECKBOX_RO|[10,u8CurrentBuskennung,1,81,0,0,0,0]|
+|Form_WTC_O_Prozesswerte.js||||idT05D9|idT05D9|1497|bool|METH_CHECKBOX_RO|[10,u8CurrentBuskennung,1,1497,0,0,0,0]|
+|Form_WTC_O_Prozesswerte.js||||idT05DA|idT05DA|1498|bool|METH_CHECKBOX_RO|[10,u8CurrentBuskennung,1,1498,0,0,0,0]|
+|Form_WTC_O_Prozesswerte.js||||idT01D2|idT01D2|466|bool|METH_CHECKBOX_RO|[10,u8CurrentBuskennung,1,466,0,0,0,0]|
+|Form_WTC_O_Prozesswerte.js||||idT0176|idT0176|373|raw|METH_CALC_WOP|[10,u8CurrentBuskennung,1,373,0,0,0,0]|
+|Form_WTC_O_Prozesswerte.js||||idT0001|idT0001|1|raw|METH_CALC_WOP|[10,u8CurrentBuskennung,1,1,0,0,0,0]|
+|Form_WTC_O_Prozesswerte.js||||idT008A|idT008A|4176|raw|METH_CALC|[10,u8CurrentBuskennung,1,4176,0,1,0,0]|
+|Form_WTC_O_Prozesswerte.js||||idT0A0C|idT0A0C|2572|°C|METH_TEMP2|[10,u8CurrentBuskennung,1,2572,0,1,0,0]|
+|Form_WTC_O_Prozesswerte.js||||idT0002|idT0002|2|°C|METH_TEMP2|[10,u8CurrentBuskennung,1,2,0,1,0,0]|
+|Form_WTC_O_Prozesswerte.js||||idT0C1D|idT0C1D|3101|°C|METH_TEMP2|[10,u8CurrentBuskennung,1,3101,0,1,0,0]|
+|Form_WTC_O_Prozesswerte.js||||idT0145|idT0145|325|°C|METH_TEMP2|[10,u8CurrentBuskennung,1,325,0,1,0,0]|
+|Form_WTC_O_Prozesswerte.js||||idT000C|idT000C|12|°C|METH_TEMP2|[10,u8CurrentBuskennung,1,12,0,1,0,0]|
+|Form_WTC_O_Prozesswerte.js||||idT000E|idT000E|14|°C|METH_TEMP2|[10,u8CurrentBuskennung,1,14,0,1,0,0]|
+|Form_WTC_O_Prozesswerte.js||||idT0076|idT0076|118|°C|METH_TEMP2|[10,u8CurrentBuskennung,1,118,0,1,0,0]|
+|Form_WTC_O_Prozesswerte.js||||idT3196|idT3196|3196|raw|METH_APPL|[10,u8CurrentBuskennung,1,3196,0,2,0,0]|
+|Form_WTC_O_Prozesswerte.js||||idT3198|idT3198|3198|raw|METH_APPL|[10,u8CurrentBuskennung,1,3198,0,2,0,0]|
+|Form_WTC_O_Prozesswerte.js||||idT02BC|idT02BC|700|raw|METH_CALC_UNSIGNED_NO_DEC_POINT|[10,u8CurrentBuskennung,1,700,0,2,0,0]|
+|Form_WTC_O_Prozesswerte.js||||idT3793|idT3793|3793|raw|METH_APPL|[10,u8CurrentBuskennung,1,3793,0,2,0,0]|
