@@ -2,7 +2,7 @@
 
 Gesamt: **103** Einträge.
 
-|script|P|text_id|word_keys|name|dom_id|weishaupt_id|unit|method|coco_address|sample_value|
+|script|P|text_id|word_keys|bezeichnung|dom_id|weishaupt_id|unit|method|coco_address|sample_value|
 |---|---|---|---|---|---|---|---|---|---|---|
 |Form_Heizkreis_Benutzer.js||111|op_type hk|Betriebsart HK|idT0112HK|274|raw|METH_CALC2|[6,u8CurrentBuskennung,1,274,0,2,0,0]||
 |Form_Heizkreis_Benutzer.js||112|normal_raumtemp|Normal Raumtemp|idT0005|5|°C|METH_TEMP|[6,u8CurrentBuskennung,1,5,0,2,0,0]||
@@ -27,7 +27,7 @@ Gesamt: **103** Einträge.
 |Form_Heizkreis_Datum.js||||Datum|idT0123|291|date|METH_DATE|[6,u8CurrentBuskennung,1,291,0,1,0,0]|2|
 |Form_Heizkreis_Datum.js||||Datum|idT0124|292|raw|METH_APPL|[6,u8CurrentBuskennung,1,292,0,1,0,0]|26|
 |Form_Heizkreis_Datum.js||||Uhrzeit|idT0125|293|date|METH_DATE|[6,u8CurrentBuskennung,1,293,0,1,0,0]|22|
-|Form_Heizkreis_Datum.js||||Uhrzeit|idT0126|294|date|METH_DATE|[6,u8CurrentBuskennung,1,294,0,1,0,0]|27|
+|Form_Heizkreis_Datum.js||||Uhrzeit|idT0126|294|date|METH_DATE|[6,u8CurrentBuskennung,1,294,0,1,0,0]|51|
 |Form_Heizkreis_Datum.js||||Sommerzeit Start|idTFDDE|64990|date|METH_DATE|[6,u8CurrentBuskennung,1,64990,0,2,0,0]||
 |Form_Heizkreis_Datum.js||||Sommerzeit Start|idTFDDF|64991|date|METH_DATE|[6,u8CurrentBuskennung,1,64991,0,2,0,0]||
 |Form_Heizkreis_Datum.js||||Sommerzeit Ende|idTFDE0|64992|date|METH_DATE|[6,u8CurrentBuskennung,1,64992,0,2,0,0]||
@@ -36,7 +36,7 @@ Gesamt: **103** Einträge.
 |Form_Heizkreis_Fachmann.js|P382|382|frost_heating_limit|Frostheizgrenze|idT02BE|702|raw|METH_APPL|[6,u8CurrentBuskennung,1,702,0,0,0,0]|10|
 |Form_Heizkreis_Fachmann.js|P383|383|on2 opti max2|Ein Opti MAX|idT0110|272|raw|METH_APPL|[6,u8CurrentBuskennung,1,272,0,0,0,0]|3|
 |Form_Heizkreis_Fachmann.js|P383|383|on2 opti actual|Ein Opti IST|idT096E|2414|raw|METH_APPL|[6,u8CurrentBuskennung,1,2414,0,0,0,0]|32768|
-|Form_Heizkreis_Fachmann.js|P388|388|roomthermostat|Raumthermostat #1|idT0A1C|2588|raw|METH_CALC2|[6,u8CurrentBuskennung,1,2588,0,0,0,0]|10|
+|Form_Heizkreis_Fachmann.js|P388|388|roomthermostat|Raumthermostat #1|idT0A1C|2588|raw|METH_CALC2|[6,u8CurrentBuskennung,1,2588,0,0,0,0]|1.0|
 |Form_Heizkreis_Fachmann.js|P394|394|max ww charge_time|Max. WW Ladezeit|idT0180|384|raw|METH_CALC2|[12,u8CurrentBuskennung,1,384,0,0,0,0]|0.0|
 |Form_Heizkreis_Konfiguration.js||315|pump||idT0973|2419|raw|METH_PROZ|[6,u8CurrentBuskennung,1,2419,0,0,0,0]|2|
 |Form_Heizkreis_Konfiguration.js||315|voltage||idT0141|321|raw|METH_PROZ|[6,u8CurrentBuskennung,1,321,0,0,0,0]|1|
@@ -89,21 +89,21 @@ Gesamt: **103** Einträge.
 |Form_WCM_SOL_Fachmann.js|P861|861|min2 collector||idT0956|956|raw|METH_CALC2|[3,u8CurrentBuskennung,1,956,0,2,0,0]||
 |Form_WCM_SOL_Fachmann.js|P862|862|switch_diff on2||idT0946|946|°C|METH_TEMP|[3,u8CurrentBuskennung,1,946,0,2,0,0]||
 |Form_WCM_SOL_Fachmann.js|P863|863|regeldiff||idT0947|947|°C|METH_TEMP|[3,u8CurrentBuskennung,1,947,0,2,0,0]||
-|Form_WTC_G_Fachmann.js|||device_conf|Sonderniveau Heizbetrieb|idT0C1E|3102|°C|METH_TEMP|[10,u8CurrentBuskennung,1,3102,0,0,0,0]|6.0 °C|
-|Form_WTC_G_Fachmann.js|||boiler_adress|AuÃenfÃ¼hler-Korrektur|idT0C1F|3103|°C|METH_TEMP|[10,u8CurrentBuskennung,1,3103,0,0,0,0]|0.0 °C|
-|Form_WTC_G_Fachmann.js|||spec_level heating_mode|Min. VL Soll|idT001F|31|°C|METH_TEMP|[10,u8CurrentBuskennung,1,31,0,0,0,0]|8.0 °C|
-|Form_WTC_G_Fachmann.js|||corr_outside_sensor|Max. VL Soll|idT0027|39|°C|METH_TEMP|[10,u8CurrentBuskennung,1,39,0,1,0,0]|78.0 °C|
-|Form_WTC_G_Fachmann.js|||facility_frost_cont|Schaltdifferenz|idT0022|34|°C|METH_TEMP|[10,u8CurrentBuskennung,1,34,0,1,0,0]|3.0 °C|
-|Form_WTC_G_Fachmann.js|||min vl target|Brenner Taktsperre|idT0143|323|raw|METH_CALC2|[10,u8CurrentBuskennung,1,323,0,1,0,0]|5|
-|Form_WTC_G_Fachmann.js|||max vl target|Max. Leistung Heizung|idT0160|319|raw|METH_CALC2|[10,u8CurrentBuskennung,1,319,0,1,0,0]|100.0|
-|Form_WTC_G_Fachmann.js|||switch_diff vl|Max. Leistung WW|idT0159|345|raw|METH_CALC2|[10,u8CurrentBuskennung,1,345,0,1,0,0]|100.0|
-|Form_WTC_G_Fachmann.js|||burner pulse_lock|Max. WW- Ladezeit|idT0180|384|raw|METH_CALC2|[10,u8CurrentBuskennung,1,384,0,1,0,0]|30|
-|Form_WTC_O_Fachmann.js|||device_conf|Sonderniveau Heizbetrieb|idT0C1E|3102|°C|METH_TEMP|[10,u8CurrentBuskennung,1,3102,0,0,0,0]|6.0 °C|
-|Form_WTC_O_Fachmann.js|||boiler_adress|AuÃenfÃ¼hler-Korrektur|idT0C1F|3103|°C|METH_TEMP|[10,u8CurrentBuskennung,1,3103,0,0,0,0]|0.0 °C|
-|Form_WTC_O_Fachmann.js|||spec_level heating_mode|Anlagenfrostschutz|idT0A00|2560|°C|METH_TEMP|[10,u8CurrentBuskennung,1,2560,0,0,0,0]|-1.0 °C|
-|Form_WTC_O_Fachmann.js|||corr_outside_sensor|Min. VL Soll|idT001F|31|°C|METH_TEMP|[10,u8CurrentBuskennung,1,31,0,0,0,0]|8.0 °C|
-|Form_WTC_O_Fachmann.js|||facility_frost_cont|Max. VL Soll|idT0027|39|°C|METH_TEMP|[10,u8CurrentBuskennung,1,39,0,1,0,0]|78.0 °C|
-|Form_WTC_O_Fachmann.js|||min vl target|Schaltdifferenz|idT0022|34|°C|METH_TEMP|[10,u8CurrentBuskennung,1,34,0,1,0,0]|3.0 °C|
-|Form_WTC_O_Fachmann.js|||max vl target|Brenner Taktsperre|idT0143|323|raw|METH_CALC2|[10,u8CurrentBuskennung,1,323,0,1,0,0]|5|
-|Form_WTC_O_Fachmann.js|||switch_diff|Max. Leistung Heizung|idT0160|4148|raw|METH_CALC2|[10,u8CurrentBuskennung,1,4148,0,1,0,0]||
-|Form_WTC_O_Fachmann.js|||burner pulse_lock|Max. WW- Ladezeit|idT0180|384|raw|METH_CALC2|[10,u8CurrentBuskennung,1,384,0,1,0,0]|30|
+|Form_WTC_G_Fachmann.js|P18|18|spec_level heating_mode|Sonderniveau Heizbetrieb|idT0C1E|3102|°C|METH_TEMP|[10,u8CurrentBuskennung,1,3102,0,0,0,0]|6.0 °C|
+|Form_WTC_G_Fachmann.js|P20|20|corr_outside_sensor|Korrektur Außenfühler|idT0C1F|3103|°C|METH_TEMP|[10,u8CurrentBuskennung,1,3103,0,0,0,0]|0.0 °C|
+|Form_WTC_G_Fachmann.js|P30|30|min vl target|Min. VL Soll|idT001F|31|°C|METH_TEMP|[10,u8CurrentBuskennung,1,31,0,0,0,0]|8.0 °C|
+|Form_WTC_G_Fachmann.js|P31|31|max vl target|Max. VL Soll|idT0027|39|°C|METH_TEMP|[10,u8CurrentBuskennung,1,39,0,1,0,0]|78.0 °C|
+|Form_WTC_G_Fachmann.js|P32|32|switch_diff vl|Schaltdifferenz VL|idT0022|34|°C|METH_TEMP|[10,u8CurrentBuskennung,1,34,0,1,0,0]|3.0 °C|
+|Form_WTC_G_Fachmann.js|P34|34|burner pulse_lock|Brenner Taktsperre|idT0143|323|raw|METH_CALC2|[10,u8CurrentBuskennung,1,323,0,1,0,0]|5|
+|Form_WTC_G_Fachmann.js|P37|37|max power heating|Max. Leistung Heizung|idT0160|319|raw|METH_CALC2|[10,u8CurrentBuskennung,1,319,0,1,0,0]|100.0|
+|Form_WTC_G_Fachmann.js|P38|38|max power ww|Max. Leistung WW|idT0159|345|raw|METH_CALC2|[10,u8CurrentBuskennung,1,345,0,1,0,0]|100.0|
+|Form_WTC_G_Fachmann.js|P52|52|max charge_time ww|Max. WW-Ladezeit|idT0180|384|raw|METH_CALC2|[10,u8CurrentBuskennung,1,384,0,1,0,0]|3.0|
+|Form_WTC_O_Fachmann.js|P18|18|spec_level heating_mode|Sonderniveau Heizbetrieb|idT0C1E|3102|°C|METH_TEMP|[10,u8CurrentBuskennung,1,3102,0,0,0,0]|6.0 °C|
+|Form_WTC_O_Fachmann.js|P20|20|corr_outside_sensor|Korrektur Außenfühler|idT0C1F|3103|°C|METH_TEMP|[10,u8CurrentBuskennung,1,3103,0,0,0,0]|0.0 °C|
+|Form_WTC_O_Fachmann.js|P23|23|facility_frost_cont|Anlagenfrostschutz|idT0A00|2560|°C|METH_TEMP|[10,u8CurrentBuskennung,1,2560,0,0,0,0]|-1.0 °C|
+|Form_WTC_O_Fachmann.js|P30|30|min vl target|Min. VL Soll|idT001F|31|°C|METH_TEMP|[10,u8CurrentBuskennung,1,31,0,0,0,0]|8.0 °C|
+|Form_WTC_O_Fachmann.js|P31|31|max vl target|Max. VL Soll|idT0027|39|°C|METH_TEMP|[10,u8CurrentBuskennung,1,39,0,1,0,0]|78.0 °C|
+|Form_WTC_O_Fachmann.js|P32|32|switch_diff vl|Schaltdifferenz VL|idT0022|34|°C|METH_TEMP|[10,u8CurrentBuskennung,1,34,0,1,0,0]|3.0 °C|
+|Form_WTC_O_Fachmann.js|P34|34|burner pulse_lock|Brenner Taktsperre|idT0143|323|raw|METH_CALC2|[10,u8CurrentBuskennung,1,323,0,1,0,0]|5|
+|Form_WTC_O_Fachmann.js|P37|37|max power heating|Max. Leistung Heizung|idT0160|4148|raw|METH_CALC2|[10,u8CurrentBuskennung,1,4148,0,1,0,0]||
+|Form_WTC_O_Fachmann.js|P52|52|max charge_time ww|Max. WW-Ladezeit|idT0180|384|raw|METH_CALC2|[10,u8CurrentBuskennung,1,384,0,1,0,0]|3.0|
