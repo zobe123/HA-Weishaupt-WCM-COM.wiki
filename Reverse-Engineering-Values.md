@@ -107,38 +107,38 @@ Gesamt: **138** Einträge.
 |Form_WTC_O_Fachmann.js|||max vl target|Brenner Taktsperre|idT0143|323|raw|METH_CALC2|[10,u8CurrentBuskennung,1,323,0,1,0,0]|
 |Form_WTC_O_Fachmann.js|||switch_diff|Max. Leistung Heizung|idT0160|4148|raw|METH_CALC2|[10,u8CurrentBuskennung,1,4148,0,1,0,0]|
 |Form_WTC_O_Fachmann.js|||burner pulse_lock|Max. WW- Ladezeit|idT0180|384|raw|METH_CALC2|[10,u8CurrentBuskennung,1,384,0,1,0,0]|
-|Form_WTC_G_Prozesswerte.js|-|0051|flame|idT0051|idT0051|81|bool|METH_CHECKBOX_RO|[10,u8CurrentBuskennung,1,81,0,0,0,0]|
-|Form_WTC_G_Prozesswerte.js|-|05D9|gasvalve|idT05D9|idT05D9|1497|bool|METH_CHECKBOX_RO|[10,u8CurrentBuskennung,1,1497,0,0,0,0]|
-|Form_WTC_G_Prozesswerte.js|-|05DA|gasvalve|idT05DA|idT05DA|1498|bool|METH_CHECKBOX_RO|[10,u8CurrentBuskennung,1,1498,0,0,0,0]|
-|Form_WTC_G_Prozesswerte.js|-|01D2|pump|idT01D2|idT01D2|466|bool|METH_CHECKBOX_RO|[10,u8CurrentBuskennung,1,466,0,0,0,0]|
-|Form_WTC_G_Prozesswerte.js|-|I10|working_state|idT0176|idT0176|373|raw|METH_CALC_WOP|[10,u8CurrentBuskennung,1,373,0,0,0,0]|
-|Form_WTC_G_Prozesswerte.js|-|I10|error|idT0001|idT0001|1|raw|METH_CALC_WOP|[10,u8CurrentBuskennung,1,1,0,0,0,0]|
-|Form_WTC_G_Prozesswerte.js|-|I11|load_state|idT008A|idT008A|138|raw|METH_CALC|[10,u8CurrentBuskennung,1,138,0,1,0,0]|
-|Form_WTC_G_Prozesswerte.js|-|I12|damped_outsidetemp|idT0A0C|idT0A0C|2572|°C|METH_TEMP2|[10,u8CurrentBuskennung,1,2572,0,1,0,0]|
-|Form_WTC_G_Prozesswerte.js|-|I13|heatexpectation|idT0002|idT0002|2|°C|METH_TEMP2|[10,u8CurrentBuskennung,1,2,0,1,0,0]|
-|Form_WTC_G_Prozesswerte.js|-|I30|pretemp estb|idT0C1D|idT0C1D|3101|°C|METH_TEMP2|[10,u8CurrentBuskennung,1,3101,0,1,0,0]|
-|Form_WTC_G_Prozesswerte.js|-|I31|exhausttemp|idT0145|idT0145|325|°C|METH_TEMP2|[10,u8CurrentBuskennung,1,325,0,1,0,0]|
-|Form_WTC_G_Prozesswerte.js|-|I33|outsidetemp|idT000C|idT000C|12|°C|METH_TEMP2|[10,u8CurrentBuskennung,1,12,0,1,0,0]|
-|Form_WTC_G_Prozesswerte.js|-|I34|hotwater_temp|idT000E|idT000E|14|°C|METH_TEMP2|[10,u8CurrentBuskennung,1,14,0,1,0,0]|
-|Form_WTC_G_Prozesswerte.js|-|I38|buffersensor|idT0076|idT0076|118|°C|METH_TEMP2|[10,u8CurrentBuskennung,1,118,0,1,0,0]|
-|Form_WTC_G_Prozesswerte.js|-|I42|opcyclecount burner|idT0C56|idT0C56|3158|raw|METH_CALC_WOP|[10,u8CurrentBuskennung,1,3158,0,2,0,0]|
-|Form_WTC_G_Prozesswerte.js|-|I43|op_hours burner|idT0C57|idT0C57|3159|raw|METH_CALC_WOP|[10,u8CurrentBuskennung,1,3159,0,2,0,0]|
-|Form_WTC_G_Prozesswerte.js|-|I45|time_since_last_check|idT02BC|idT02BC|700|raw|METH_CALC_UNSIGNED_NO_DEC_POINT|[10,u8CurrentBuskennung,1,700,0,2,0,0]|
-|Form_WTC_O_Prozesswerte.js|-|0051|flame|idT0051|idT0051|81|bool|METH_CHECKBOX_RO|[10,u8CurrentBuskennung,1,81,0,0,0,0]|
-|Form_WTC_O_Prozesswerte.js|-|05D9|magnetvalve|idT05D9|idT05D9|1497|bool|METH_CHECKBOX_RO|[10,u8CurrentBuskennung,1,1497,0,0,0,0]|
-|Form_WTC_O_Prozesswerte.js|-|05DA|magnetvalve|idT05DA|idT05DA|1498|bool|METH_CHECKBOX_RO|[10,u8CurrentBuskennung,1,1498,0,0,0,0]|
-|Form_WTC_O_Prozesswerte.js|-|01D2|pump|idT01D2|idT01D2|466|bool|METH_CHECKBOX_RO|[10,u8CurrentBuskennung,1,466,0,0,0,0]|
-|Form_WTC_O_Prozesswerte.js|-|I10|working_state|idT0176|idT0176|373|raw|METH_CALC_WOP|[10,u8CurrentBuskennung,1,373,0,0,0,0]|
-|Form_WTC_O_Prozesswerte.js|-|I10|error|idT0001|idT0001|1|raw|METH_CALC_WOP|[10,u8CurrentBuskennung,1,1,0,0,0,0]|
-|Form_WTC_O_Prozesswerte.js|-|I11|load_state|idT008A|idT008A|4176|raw|METH_CALC|[10,u8CurrentBuskennung,1,4176,0,1,0,0]|
-|Form_WTC_O_Prozesswerte.js|-|I12|damped_outsidetemp|idT0A0C|idT0A0C|2572|°C|METH_TEMP2|[10,u8CurrentBuskennung,1,2572,0,1,0,0]|
-|Form_WTC_O_Prozesswerte.js|-|I13|heatexpectation|idT0002|idT0002|2|°C|METH_TEMP2|[10,u8CurrentBuskennung,1,2,0,1,0,0]|
-|Form_WTC_O_Prozesswerte.js|-|I30|pretemp estb|idT0C1D|idT0C1D|3101|°C|METH_TEMP2|[10,u8CurrentBuskennung,1,3101,0,1,0,0]|
-|Form_WTC_O_Prozesswerte.js|-|I31|exhausttemp|idT0145|idT0145|325|°C|METH_TEMP2|[10,u8CurrentBuskennung,1,325,0,1,0,0]|
-|Form_WTC_O_Prozesswerte.js|-|I33|outsidetemp|idT000C|idT000C|12|°C|METH_TEMP2|[10,u8CurrentBuskennung,1,12,0,1,0,0]|
-|Form_WTC_O_Prozesswerte.js|-|I34|hotwater_temp|idT000E|idT000E|14|°C|METH_TEMP2|[10,u8CurrentBuskennung,1,14,0,1,0,0]|
-|Form_WTC_O_Prozesswerte.js|-|I38|buffertemp|idT0076|idT0076|118|°C|METH_TEMP2|[10,u8CurrentBuskennung,1,118,0,1,0,0]|
-|Form_WTC_O_Prozesswerte.js|-||opcyclecounter burner|idT3196|idT3196|3196|raw|METH_APPL|[10,u8CurrentBuskennung,1,3196,0,2,0,0]|
-|Form_WTC_O_Prozesswerte.js|-||op_hours burner|idT3198|idT3198|3198|raw|METH_APPL|[10,u8CurrentBuskennung,1,3198,0,2,0,0]|
-|Form_WTC_O_Prozesswerte.js|-||time_since_last_check|idT02BC|idT02BC|700|raw|METH_CALC_UNSIGNED_NO_DEC_POINT|[10,u8CurrentBuskennung,1,700,0,2,0,0]|
-|Form_WTC_O_Prozesswerte.js|-||oil_meter|idT3793|idT3793|3793|raw|METH_APPL|[10,u8CurrentBuskennung,1,3793,0,2,0,0]|
+|Form_WTC_G_Prozesswerte.js|-|0051|flame|Flamme|idT0051|81|bool|METH_CHECKBOX_RO|[10,u8CurrentBuskennung,1,81,0,0,0,0]|
+|Form_WTC_G_Prozesswerte.js|-|05D9|gasvalve|Gasventil 1|idT05D9|1497|bool|METH_CHECKBOX_RO|[10,u8CurrentBuskennung,1,1497,0,0,0,0]|
+|Form_WTC_G_Prozesswerte.js|-|05DA|gasvalve|Gasventil 2|idT05DA|1498|bool|METH_CHECKBOX_RO|[10,u8CurrentBuskennung,1,1498,0,0,0,0]|
+|Form_WTC_G_Prozesswerte.js|-|01D2|pump|Pumpe|idT01D2|466|bool|METH_CHECKBOX_RO|[10,u8CurrentBuskennung,1,466,0,0,0,0]|
+|Form_WTC_G_Prozesswerte.js|-|I10|working_state|Betriebszustand|idT0176|373|raw|METH_CALC_WOP|[10,u8CurrentBuskennung,1,373,0,0,0,0]|
+|Form_WTC_G_Prozesswerte.js|-|I10|error|Status|idT0001|1|raw|METH_CALC_WOP|[10,u8CurrentBuskennung,1,1,0,0,0,0]|
+|Form_WTC_G_Prozesswerte.js|-|I11|load_state|Laststellung|idT008A|138|raw|METH_CALC|[10,u8CurrentBuskennung,1,138,0,1,0,0]|
+|Form_WTC_G_Prozesswerte.js|-|I12|damped_outsidetemp|Gedämpfte Außentemperatur|idT0A0C|2572|°C|METH_TEMP2|[10,u8CurrentBuskennung,1,2572,0,1,0,0]|
+|Form_WTC_G_Prozesswerte.js|-|I13|heatexpectation|Wärmeanforderung|idT0002|2|°C|METH_TEMP2|[10,u8CurrentBuskennung,1,2,0,1,0,0]|
+|Form_WTC_G_Prozesswerte.js|-|I30|pretemp estb|Vorlauftemperatur (ESTB)|idT0C1D|3101|°C|METH_TEMP2|[10,u8CurrentBuskennung,1,3101,0,1,0,0]|
+|Form_WTC_G_Prozesswerte.js|-|I31|exhausttemp|Abgastemperatur|idT0145|325|°C|METH_TEMP2|[10,u8CurrentBuskennung,1,325,0,1,0,0]|
+|Form_WTC_G_Prozesswerte.js|-|I33|outsidetemp|Außentemperatur|idT000C|12|°C|METH_TEMP2|[10,u8CurrentBuskennung,1,12,0,1,0,0]|
+|Form_WTC_G_Prozesswerte.js|-|I34|hotwater_temp|Warmwassertemperatur|idT000E|14|°C|METH_TEMP2|[10,u8CurrentBuskennung,1,14,0,1,0,0]|
+|Form_WTC_G_Prozesswerte.js|-|I38|buffersensor|Puffersensor B10|idT0076|118|°C|METH_TEMP2|[10,u8CurrentBuskennung,1,118,0,1,0,0]|
+|Form_WTC_G_Prozesswerte.js|-|I42|opcyclecount burner|Schaltspielzahl Brenner|idT0C56|3158|raw|METH_CALC_WOP|[10,u8CurrentBuskennung,1,3158,0,2,0,0]|
+|Form_WTC_G_Prozesswerte.js|-|I43|op_hours burner|Betriebsstunden Brenner|idT0C57|3159|raw|METH_CALC_WOP|[10,u8CurrentBuskennung,1,3159,0,2,0,0]|
+|Form_WTC_G_Prozesswerte.js|-|I45|time_since_last_check|Zeit seit letzter Wartung|idT02BC|700|raw|METH_CALC_UNSIGNED_NO_DEC_POINT|[10,u8CurrentBuskennung,1,700,0,2,0,0]|
+|Form_WTC_O_Prozesswerte.js|-|0051|flame|Flamme|idT0051|81|bool|METH_CHECKBOX_RO|[10,u8CurrentBuskennung,1,81,0,0,0,0]|
+|Form_WTC_O_Prozesswerte.js|-|05D9|magnetvalve|Magnetventil 1|idT05D9|1497|bool|METH_CHECKBOX_RO|[10,u8CurrentBuskennung,1,1497,0,0,0,0]|
+|Form_WTC_O_Prozesswerte.js|-|05DA|magnetvalve|Magnetventil 2|idT05DA|1498|bool|METH_CHECKBOX_RO|[10,u8CurrentBuskennung,1,1498,0,0,0,0]|
+|Form_WTC_O_Prozesswerte.js|-|01D2|pump|Pumpe|idT01D2|466|bool|METH_CHECKBOX_RO|[10,u8CurrentBuskennung,1,466,0,0,0,0]|
+|Form_WTC_O_Prozesswerte.js|-|I10|working_state|Betriebszustand|idT0176|373|raw|METH_CALC_WOP|[10,u8CurrentBuskennung,1,373,0,0,0,0]|
+|Form_WTC_O_Prozesswerte.js|-|I10|error|Status|idT0001|1|raw|METH_CALC_WOP|[10,u8CurrentBuskennung,1,1,0,0,0,0]|
+|Form_WTC_O_Prozesswerte.js|-|I11|load_state|Laststellung|idT008A|4176|raw|METH_CALC|[10,u8CurrentBuskennung,1,4176,0,1,0,0]|
+|Form_WTC_O_Prozesswerte.js|-|I12|damped_outsidetemp|Gedämpfte Außentemperatur|idT0A0C|2572|°C|METH_TEMP2|[10,u8CurrentBuskennung,1,2572,0,1,0,0]|
+|Form_WTC_O_Prozesswerte.js|-|I13|heatexpectation|Wärmeanforderung|idT0002|2|°C|METH_TEMP2|[10,u8CurrentBuskennung,1,2,0,1,0,0]|
+|Form_WTC_O_Prozesswerte.js|-|I30|pretemp estb|Vorlauftemperatur (ESTB)|idT0C1D|3101|°C|METH_TEMP2|[10,u8CurrentBuskennung,1,3101,0,1,0,0]|
+|Form_WTC_O_Prozesswerte.js|-|I31|exhausttemp|Abgastemperatur|idT0145|325|°C|METH_TEMP2|[10,u8CurrentBuskennung,1,325,0,1,0,0]|
+|Form_WTC_O_Prozesswerte.js|-|I33|outsidetemp|Außentemperatur|idT000C|12|°C|METH_TEMP2|[10,u8CurrentBuskennung,1,12,0,1,0,0]|
+|Form_WTC_O_Prozesswerte.js|-|I34|hotwater_temp|Warmwassertemperatur|idT000E|14|°C|METH_TEMP2|[10,u8CurrentBuskennung,1,14,0,1,0,0]|
+|Form_WTC_O_Prozesswerte.js|-|I38|buffertemp|Puffertemperatur|idT0076|118|°C|METH_TEMP2|[10,u8CurrentBuskennung,1,118,0,1,0,0]|
+|Form_WTC_O_Prozesswerte.js|-||opcyclecounter burner|Schaltspielzahl Brenner|idT3196|3196|raw|METH_APPL|[10,u8CurrentBuskennung,1,3196,0,2,0,0]|
+|Form_WTC_O_Prozesswerte.js|-||op_hours burner|Betriebsstunden Brenner|idT3198|3198|raw|METH_APPL|[10,u8CurrentBuskennung,1,3198,0,2,0,0]|
+|Form_WTC_O_Prozesswerte.js|-||time_since_last_check|Zeit seit letzter Wartung|idT02BC|700|raw|METH_CALC_UNSIGNED_NO_DEC_POINT|[10,u8CurrentBuskennung,1,700,0,2,0,0]|
+|Form_WTC_O_Prozesswerte.js|-||oil_meter|Ölzähler|idT3793|3793|raw|METH_APPL|[10,u8CurrentBuskennung,1,3793,0,2,0,0]|
