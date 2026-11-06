@@ -1,6 +1,15 @@
 # Reverse Engineering Values (WCM-COM)
 
-Gesamt: **138** Einträge.
+This is an experimental evidence table extracted from the original WCM-COM
+WebUI. It is intended for protocol research, not as a list of supported Home
+Assistant entities. Rows can be incomplete, model-specific or ambiguous until
+verified against hardware and the surrounding WebUI page.
+
+Before implementing a row, verify its page, parameter ID, bus, module type,
+request group, conversion and WTC-G/WTC-OB applicability. The integration code
+and tests are the source of truth for supported behavior.
+
+Total: **138** entries.
 
 |script|P|text_id|word_keys|bezeichnung|dom_id|weishaupt_id|unit|method|coco_address|
 |---|---|---|---|---|---|---|---|---|---|
@@ -59,7 +68,7 @@ Gesamt: **138** Einträge.
 |Form_WCM_KA_Fachmann.js||577|max charge_time ww|Abregeldiff|idTFDE9|65001|°C|METH_TEMP|[9,u8CurrentBuskennung,1,65001,0,3,0,0]|
 |Form_WCM_KA_Fachmann.js||578|max power ww|1/P Regler|idT029F|671|raw|METH_CALC2|[9,u8CurrentBuskennung,1,671,0,3,0,0]|
 |Form_WCM_KA_Fachmann.js||591|date|I Regler|idT029E|670|raw|METH_CALC2|[9,u8CurrentBuskennung,1,670,0,3,0,0]|
-|Form_WCM_KA_Fachmann.js||592|time|Weiche ÃberhÃ¶h|idTFDE8|65000|°C|METH_TEMP|[9,u8CurrentBuskennung,1,65000,0,3,0,0]|
+|Form_WCM_KA_Fachmann.js||592|time|Weiche Überhöh|idTFDE8|65000|°C|METH_TEMP|[9,u8CurrentBuskennung,1,65000,0,3,0,0]|
 |Form_WCM_KA_Fachmann.js||593|summertime begin|Weiche Min.|idTFDE7|64999|°C|METH_TEMP|[9,u8CurrentBuskennung,1,64999,0,3,0,0]|
 |Form_WCM_KA_Fachmann.js||594|summertime end|Weiche Max|idTFDE6|64998|°C|METH_TEMP|[9,u8CurrentBuskennung,1,64998,0,3,0,0]|
 |Form_WCM_KA_Fachmann.js||||Normal WW Soll|idT0013|19|°C|METH_TEMP|[9,u8CurrentBuskennung,1,19,0,4,0,0]|
@@ -90,7 +99,7 @@ Gesamt: **138** Einträge.
 |Form_WCM_SOL_Fachmann.js||862|switch_diff on2||idT0946|946|°C|METH_TEMP|[3,u8CurrentBuskennung,1,946,0,2,0,0]|
 |Form_WCM_SOL_Fachmann.js||863|regeldiff||idT0947|947|°C|METH_TEMP|[3,u8CurrentBuskennung,1,947,0,2,0,0]|
 |Form_WTC_G_Fachmann.js|||device_conf|Sonderniveau Heizbetrieb|idT0C1E|3102|°C|METH_TEMP|[10,u8CurrentBuskennung,1,3102,0,0,0,0]|
-|Form_WTC_G_Fachmann.js|||boiler_adress|AuÃenfÃ¼hler-Korrektur|idT0C1F|3103|°C|METH_TEMP|[10,u8CurrentBuskennung,1,3103,0,0,0,0]|
+|Form_WTC_G_Fachmann.js|||boiler_adress|Außenfühler-Korrektur|idT0C1F|3103|°C|METH_TEMP|[10,u8CurrentBuskennung,1,3103,0,0,0,0]|
 |Form_WTC_G_Fachmann.js|||spec_level heating_mode|Min. VL Soll|idT001F|31|°C|METH_TEMP|[10,u8CurrentBuskennung,1,31,0,0,0,0]|
 |Form_WTC_G_Fachmann.js|||corr_outside_sensor|Max. VL Soll|idT0027|39|°C|METH_TEMP|[10,u8CurrentBuskennung,1,39,0,1,0,0]|
 |Form_WTC_G_Fachmann.js|||facility_frost_cont|Schaltdifferenz|idT0022|34|°C|METH_TEMP|[10,u8CurrentBuskennung,1,34,0,1,0,0]|
@@ -99,7 +108,7 @@ Gesamt: **138** Einträge.
 |Form_WTC_G_Fachmann.js|||switch_diff vl|Max. Leistung WW|idT0159|345|raw|METH_CALC2|[10,u8CurrentBuskennung,1,345,0,1,0,0]|
 |Form_WTC_G_Fachmann.js|||burner pulse_lock|Max. WW- Ladezeit|idT0180|384|raw|METH_CALC2|[10,u8CurrentBuskennung,1,384,0,1,0,0]|
 |Form_WTC_O_Fachmann.js|||device_conf|Sonderniveau Heizbetrieb|idT0C1E|3102|°C|METH_TEMP|[10,u8CurrentBuskennung,1,3102,0,0,0,0]|
-|Form_WTC_O_Fachmann.js|||boiler_adress|AuÃenfÃ¼hler-Korrektur|idT0C1F|3103|°C|METH_TEMP|[10,u8CurrentBuskennung,1,3103,0,0,0,0]|
+|Form_WTC_O_Fachmann.js|||boiler_adress|Außenfühler-Korrektur|idT0C1F|3103|°C|METH_TEMP|[10,u8CurrentBuskennung,1,3103,0,0,0,0]|
 |Form_WTC_O_Fachmann.js|||spec_level heating_mode|Anlagenfrostschutz|idT0A00|2560|°C|METH_TEMP|[10,u8CurrentBuskennung,1,2560,0,0,0,0]|
 |Form_WTC_O_Fachmann.js|||corr_outside_sensor|Min. VL Soll|idT001F|31|°C|METH_TEMP|[10,u8CurrentBuskennung,1,31,0,0,0,0]|
 |Form_WTC_O_Fachmann.js|||facility_frost_cont|Max. VL Soll|idT0027|39|°C|METH_TEMP|[10,u8CurrentBuskennung,1,39,0,1,0,0]|

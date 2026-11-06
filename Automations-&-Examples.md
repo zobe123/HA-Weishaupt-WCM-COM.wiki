@@ -1,42 +1,141 @@
-   This page shows practical automations using the Weishaupt WCM-COM integration.                                                                                   
-                                                                                                                                                                    
-   ## Alarm on error codes                                                                                                                                          
-                                                                                                                                                                    
-   You can create an automation that triggers when the controller reports an error code.                                                                            
-                                                                                                                                                                    
-   ### Example automation (YAML)                                                                                                                                    
-                                                                                                                                                                    
-   ```yaml                                                                                                                                                          
-   alias: Weishaupt – Alarm on error code                                                                                                                           
-   description: Trigger an alarm when the Weishaupt controller reports an error code                                                                                
-   mode: single                                                                                                                                                     
-                                                                                                                                                                    
-   trigger:                                                                                                                                                         
-     - platform: numeric_state                                                                                                                                      
-       entity_id: sensor.weishaupt_status                                                                                                                           
-       above: 0   # Trigger on any error/warning code > 0                                                                                                           
-                                                                                                                                                                    
-   condition: []                                                                                                                                                    
-                                                                                                                                                                    
-   action:                                                                                                                                                          
-     - service: notify.notify                                                                                                                                       
-       data:                                                                                                                                                        
-         message: >                                                                                                                                                 
-           Weishaupt error alarm: Code {{ states('sensor.weishaupt_status') }}                                                                                      
-                                                                                                                                                                    
-     - service: persistent_notification.create                                                                                                                      
-       data:                                                                                                                                                        
-         title: "Weishaupt error alarm"                                                                                                                             
-         message: >                                                                                                                                                 
-           The Weishaupt heating system reported an error.                                                                                                          
-           Error code: {{ states('sensor.weishaupt_status') }}.                                                                                                     
- ```                                                                                                                                                                
-                                                                                                                                                                    
- ### Explanation                                                                                                                                                    
-                                                                                                                                                                    
- - Trigger: The automation is triggered when sensor.weishaupt_status becomes greater than 0.                                                                        
- - Actions:                                                                                                                                                         
-     - Send a notification via the default notify.notify service.                                                                                                   
-     - Create a persistent notification in the Home Assistant UI.                                                                                                   
-                                                                                                                                                                    
- You can adjust the entity_id to match your actual status sensor and restrict the trigger to specific codes or ranges (e.g. only fatal errors).
+# Automations & Examples
+
+## Reliable fault alert
+
+The integration's `Status` entity is an enum. Its internal state is `normal`
+when no fault is present and `code_11`, `code_12`, and so on for reported
+faults or warnings. It is **not a numeric sensor**, so a `numeric_state`
+trigger with `above: 0` is incorrect.
+
+Entity IDs are generated by Home Assistant. Replace every occurrence of
+`sensor.your_weishaupt_status` below with the actual Status entity ID shown in
+**Developer tools → States**.
+
+### 1. Create a problem binary sensor
+
+Add this to `configuration.yaml` or merge it into an existing `template:`
+section:
+
+```yaml
+template:
+  - binary_sensor:
+      - name: Weishaupt fault active
+        unique_id: weishaupt_fault_active
+        device_class: problem
+        availability: >-
+          {{ states('sensor.your_weishaupt_status')
+             not in ['unknown', 'unavailable'] }}
+        state: >-
+          {{ not is_state('sensor.your_weishaupt_status', 'normal') }}
+        attributes:
+          controller_status: >-
+            {{ states('sensor.your_weishaupt_status') }}
+```
+
+Restart Home Assistant after adding the template entity.
+
+### 2. Add an Alert
+
+The Home Assistant Alert integration provides immediate notification,
+configurable reminders, acknowledgement and a recovery message. Add this to
+`configuration.yaml`:
+
+```yaml
+alert:
+  weishaupt_fault:
+    name: Weishaupt fault
+    entity_id: binary_sensor.weishaupt_fault_active
+    state: "on"
+    repeat:
+      - 5
+      - 30
+      - 120
+    can_acknowledge: true
+    skip_first: false
+    message: >-
+      Weishaupt reports
+      {{ states('sensor.your_weishaupt_status') }}.
+    done_message: Weishaupt reports normal operation again.
+    notifiers:
+      - mobile_app_your_phone
+```
+
+Replace `mobile_app_your_phone` with the suffix of a notifier that exists in
+your Home Assistant instance. For example, the action
+`notify.mobile_app_manuel_phone` becomes `mobile_app_manuel_phone` here.
+
+The alert remains active while the controller reports a problem, repeats at
+the configured intervals and sends `done_message` only after an alert was
+actually raised. It can be acknowledged from its Alert entity without hiding
+the underlying controller state.
+
+## Simple UI automation instead of Alert
+
+For a single notification without reminders, create an automation in the UI
+using `binary_sensor.weishaupt_fault_active`:
+
+```yaml
+alias: Weishaupt fault notification
+mode: restart
+triggers:
+  - trigger: state
+    entity_id: binary_sensor.weishaupt_fault_active
+    to: "on"
+    id: fault
+  - trigger: state
+    entity_id: binary_sensor.weishaupt_fault_active
+    to: "off"
+    id: recovery
+actions:
+  - choose:
+      - conditions:
+          - condition: trigger
+            id: fault
+        sequence:
+          - action: notify.send_message
+            target:
+              entity_id: notify.your_phone
+            data:
+              message: >-
+                Weishaupt reports
+                {{ states('sensor.your_weishaupt_status') }}.
+      - conditions:
+          - condition: trigger
+            id: recovery
+        sequence:
+          - action: notify.send_message
+            target:
+              entity_id: notify.your_phone
+            data:
+              message: Weishaupt reports normal operation again.
+```
+
+Use a specific notify entity. `notify.notify` merely selects the first
+available notifier and may send to an unexpected destination.
+
+## Persistent Home Assistant notification
+
+If the alert should also appear in Home Assistant's notification panel, add a
+`persistent_notification.create` action with a stable ID:
+
+```yaml
+- action: persistent_notification.create
+  data:
+    notification_id: weishaupt_fault
+    title: Weishaupt fault
+    message: >-
+      Current status: {{ states('sensor.your_weishaupt_status') }}
+```
+
+On recovery, remove exactly that notification:
+
+```yaml
+- action: persistent_notification.dismiss
+  data:
+    notification_id: weishaupt_fault
+```
+
+See the official Home Assistant documentation for
+[Alert](https://www.home-assistant.io/integrations/alert/),
+[Notifications](https://www.home-assistant.io/integrations/notify/) and
+[Persistent Notification](https://www.home-assistant.io/integrations/persistent_notification/).

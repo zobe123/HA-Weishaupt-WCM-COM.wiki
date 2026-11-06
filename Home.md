@@ -1,40 +1,42 @@
-   # HA-Weishaupt-WCM-COM – Wiki                                                                                                                                    
-                                                                                                                                                                    
-   Welcome to the wiki for the **Weishaupt WCM-COM** Home Assistant integration.                                                                                    
-                                                                                                                                                                    
-   This wiki complements the [README](https://github.com/zobe123/HA-Weishaupt-WCM-COM) with:                                                                        
-                                                                                                                                                                    
-   - Practical examples (automations, alarms)                                                                                                                       
-   - Detailed descriptions of entities and expert parameters                                                                                                        
-   - Troubleshooting and FAQs                                                                                                                                       
-   - Notes about the internal CoCo/OBJTELEGRAMM mapping                                                                                                             
-                                                                                                                                                                    
-   ## Quick links                                                                                                                                                   
-                                                                                                                                                                    
-   - **[Installation & Setup](./Installation-&-Setup)**
-     – How to install via HACS or manually and configure the integration                                                                                            
-                                                                                                                                                                    
-   - **[Entities & Expert Parameters](./Entities-&-Expert-Parameters)**
-     – Overview of all standard sensors and expert (Fachmann) values (P10/P12/…/P52)                                                                                
-                                                                                                                                                                    
-   - **[Automations & Examples](./Automations-&-Examples)**
-     – Example automations, e.g. alarm on error codes                                                                                                               
-                                                                                                                                                                    
-   - **[Troubleshooting & FAQ](./Troubleshooting-&-FAQ)**
-     – Common issues (−100 °C, `server busy`, `unavailable`, …) and how to fix them
+# HA-Weishaupt-WCM-COM wiki
 
-   - **[Development Notes](./Development-Notes)**
-     – Internal mapping (CoCo/OBJTELEGRAMM, parameter ids, scaling)
+This wiki documents the current stable release of the
+**Weishaupt WCM-COM** integration for Home Assistant. It complements the
+[README](https://github.com/zobe123/HA-Weishaupt-WCM-COM) with setup details,
+examples and technical background.
 
-   - **[Example Dashboard](./Example-Dashboard)**
-     – Screenshot & code
-                                                                                                                                                                    
-   ## Where to start                                                                                                                                                
-                                                                                                                                                                    
-   If you’re new to this integration:                                                                                                                               
-                                                                                                                                                                    
-   1. Read the [README](https://github.com/zobe123/HA-Weishaupt-WCM-COM) for basic installation.                                                                    
-   2. Check **Installation & Setup** in this wiki for HACS and configuration details.                                                                               
-   3. Use **Automations & Examples** to create useful notifications and automations around your heating system.                                                     
-                                                                                                                                                                    
-   If you’re interested in the internal mapping or want to extend the integration, see **Development Notes**.                                       
+## Start here
+
+1. [Installation & Setup](./Installation-&-Setup) — install the integration,
+   select the correct heat-generator profile and review its options.
+2. [Entities & Expert Parameters](./Entities-&-Expert-Parameters) — understand
+   devices, entity types, heating-circuit routing and writable settings.
+3. [Time Programs](./Time-Programs) — use the combined overview, weekly editor,
+   calendar entities and time-program actions.
+4. [Automations & Examples](./Automations-&-Examples) — create a reliable fault
+   alert with reminders, acknowledgement and a recovery message.
+5. [Troubleshooting & FAQ](./Troubleshooting-&-FAQ) — solve connection,
+   availability, polling, firmware and frontend issues.
+
+## More examples and technical references
+
+- [Example Dashboard](./Example-Dashboard) — portable dashboard snippets that
+  use entity placeholders instead of assuming fixed entity IDs.
+- [Development Notes](./Development-Notes) — current architecture, protocol
+  grouping, locking, writes and tests.
+- [Reverse-Engineering Values](./Reverse-Engineering-Values) — an experimental
+  protocol reference derived from the original WCM-COM WebUI.
+
+## Important safety defaults
+
+- The integration is read-only unless **Allow writes to WCM-COM (expert mode)**
+  is explicitly enabled.
+- The automatic firmware lookup has a separate opt-in because it sends one
+  search command to the controller. It never installs firmware.
+- One WCM-COM entry can be configured per Home Assistant installation.
+- Entity IDs are generated by Home Assistant and can change when a device or
+  entity is renamed. Always copy the actual ID from **Developer tools →
+  States** before using an example.
+
+For bugs and feature requests, use the
+[GitHub issue tracker](https://github.com/zobe123/HA-Weishaupt-WCM-COM/issues).
