@@ -7,9 +7,10 @@
 - The WCM-COM IP address and, if configured, its username and password.
 - The correct heat-generator profile: **WTC-G** or **WTC-OB**.
 
-## Install with HACS
+## Install with Marketplace / HACS
 
-1. Open **HACS → Integrations**.
+1. Open **Marketplace** on Home Assistant 2026.11 or newer. On older Home
+   Assistant releases, open **HACS → Integrations**.
 2. Search for **Weishaupt WCM-COM** and install it.
 3. Restart Home Assistant.
 
@@ -72,8 +73,8 @@ settings.
 
 ## Updating
 
-- HACS: install the offered update and restart Home Assistant if HACS requests
-  it.
+- Marketplace/HACS: install the offered update and restart Home Assistant if
+  requested.
 - Manual install: pull or download the new release, replace only
   `custom_components/weishaupt_wcm_com`, then restart Home Assistant.
 
