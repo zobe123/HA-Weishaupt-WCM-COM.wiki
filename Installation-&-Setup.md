@@ -2,7 +2,7 @@
 
 ## Requirements
 
-- A supported Home Assistant installation with Python 3.11 or newer.
+- Home Assistant 2024.7.0 or newer with Python 3.11 or newer.
 - A Weishaupt WCM-COM reachable from Home Assistant over the local network.
 - The WCM-COM IP address and, if configured, its username and password.
 - The correct heat-generator profile: **WTC-G** or **WTC-OB**.
@@ -11,11 +11,7 @@
 
 1. Open **HACS → Integrations**.
 2. Search for **Weishaupt WCM-COM** and install it.
-3. If it is not yet available in the default store, open the HACS menu,
-   select **Custom repositories** and add:
-   - Repository: `https://github.com/zobe123/HA-Weishaupt-WCM-COM`
-   - Category: `Integration`
-4. Restart Home Assistant.
+3. Restart Home Assistant.
 
 ## Manual installation
 
